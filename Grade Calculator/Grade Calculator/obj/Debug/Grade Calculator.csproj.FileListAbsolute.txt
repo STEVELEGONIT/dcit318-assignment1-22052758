@@ -1,0 +1,7 @@
+C:\Users\s\source\repos\Grade Calculator\Grade Calculator\bin\Debug\Grade Calculator.exe.config
+C:\Users\s\source\repos\Grade Calculator\Grade Calculator\bin\Debug\Grade Calculator.exe
+C:\Users\s\source\repos\Grade Calculator\Grade Calculator\bin\Debug\Grade Calculator.pdb
+C:\Users\s\source\repos\Grade Calculator\Grade Calculator\obj\Debug\Grade Calculator.csproj.AssemblyReference.cache
+C:\Users\s\source\repos\Grade Calculator\Grade Calculator\obj\Debug\Grade Calculator.csproj.CoreCompileInputs.cache
+C:\Users\s\source\repos\Grade Calculator\Grade Calculator\obj\Debug\Grade Calculator.exe
+C:\Users\s\source\repos\Grade Calculator\Grade Calculator\obj\Debug\Grade Calculator.pdb
